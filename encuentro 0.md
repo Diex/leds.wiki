@@ -39,9 +39,9 @@ y finalmente, lo mas importante de todo el asunto es como calcular el [consumo e
 # TP1:
 ------
 
-buscar en internet el circuito, comprar los componentes y armar un circuito de destello de led y auto fantastico
+buscar en internet el circuito, comprar los componentes y armar un circuito de destello de led
 
-	- oscilador
+	- oscilador (con NE555)
 	- semiconductores
 	- CI
 	- pov 
@@ -77,16 +77,20 @@ buscar en internet el circuito, comprar los componentes y armar un circuito de d
 
 	circuitos básicos y cálculos necesarios para su aplicación instantánea. (led wizard)
 
+
+
 	
-TP 2:
-investigar como se dimmeriza un led. construir un circuito.
+# TP 2:
+-----
+
+	investigar como se dimmeriza un led. construir un circuito.
+	- PWM
 
 
-CLASE 3:
+## tercera parte:
 
 
-	problema de la tension en el led:
-		cómo calcular la R si no conozco la Vf del led:
+### problema de la tension en el led: ¿cómo calcular la R si no conozco la Vf del led¿
 
 		http://www.neoteo.com/electronica-basica-ley-de-ohm-resistencias/
 		http://www.neoteo.com/tension-corriente-led-resistencias/
