@@ -1,6 +1,3 @@
-#  ENCUENTRO 0
--------------- 
-
 ## primera parte  
 
 ## Conceptos funtamentales: Electrónica básica aplicada
