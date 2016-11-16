@@ -64,8 +64,6 @@ Short circuits on Arduino pins, or attempting to run high current devices from t
 [ejemplo usando arduino](http://www.haberocean.com/2014/11/simple-circuit-for-controlling-led-strip-using-arduino-mega-and-uln2803/).  
 
 
-
-
 ## Aplicaciones 1: En el ámbito de las artes experimentales.
 	
 	proyecto: la manifestacion irrepetible de una lejania (v.1.0)
@@ -77,6 +75,7 @@ Short circuits on Arduino pins, or attempting to run high current devices from t
 	consumo.
 	calor.
 	calculo de instalación y fuentes, cables, interruptores, etc.
+	tlc5940
 
 
 
