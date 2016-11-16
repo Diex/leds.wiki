@@ -14,28 +14,7 @@ de cualquier forma lo que mas nos interesa es el transistor en corte/saturación
 
 
 [algunos circuitos de osciladores muy sencillos](http://www.build-electronic-circuits.com/simple-electronic-circuits/).  
-
-## transistores para mover leds de potencia
-
-
-experimentos varios con un transistor.
-
-
-proyectos electrónicos
-http://www.proyectoelectronico.com/simples/intermitente-leds.html
-
-
-## Aplicaciones 1: En el ámbito de las artes experimentales.
-	
-	proyecto: la manifestacion irrepetible de una lejania (v.1.0)
-	proyecto: la manifestacion irrepetible de una lejania (v.1.1)
-	proyecto: la manifestacion irrepetible de una lejania (v.2.0)	
-
-	leds de potencia
-	alimentación.
-	consumo.
-	calor.
-	calculo de instalación y fuentes, cables, interruptores, etc.
+[y proyectos electrónicos varios con transistores](http://www.proyectoelectronico.com/simples/intermitente-leds.html).  
 
 
 ## introducción a arduino
@@ -49,7 +28,7 @@ http://www.proyectoelectronico.com/simples/intermitente-leds.html
 + el playground [arduino playground](http://playground.arduino.cc/)  
 + todo lo demás (por ejemplo, este curso)
 
-# hola mundo  
+### hola mundo  
 
 un "hola mundo" es un pequeño programa que nos sirve para saber si efectivamente tenemos todo correctamente instalado y estamos en condiciones de ponernos a desarrollar nuestros propios proyectos. en este caso, lo mas común es usar el ejemplo "Blink" que viene con el editor.
 lo que debería ocurrir luego de cargarlo es que el led montado en la placa del arduino que se encuentra conectado al pin13 titile a intervalos de un segundo.  el código (copio este aca pero en general debería buscar los ejemplos en la [raiz de este repositorio](https://github.com/Diex/arduinodesdecero/))
@@ -72,6 +51,35 @@ Arduino cuenta con una cantidad variable según el modelo de pines que pueden se
 	  delay(1000);              // wait for a second
 	}
 
+
+[los pines de salida en arduino](https://www.arduino.cc/en/Tutorial/DigitalPins).   
+
+	Properties of Pins Configured as OUTPUT
+
+	Pins configured as OUTPUT with pinMode() are said to be in a low-impedance state. This means that they can provide a substantial amount of current to other circuits. Atmega pins can source (provide positive current) or sink (provide negative current) up to 40 mA (milliamps) of current to other devices/circuits. This is enough current to brightly light up an LED (don't forget the series resistor), or run many sensors, for example, but not enough current to run most relays, solenoids, or motors.
+
+	Short circuits on Arduino pins, or attempting to run high current devices from them, can damage or destroy the output transistors in the pin, or damage the entire Atmega chip. Often this will result in a "dead" pin in the microcontroller but the remaining chip will still function adequately. For this reason it is a good idea to connect OUTPUT pins to other devices with 470Ω or 1k resistors, unless maximum current draw from the pins is required for a particular application.
+
+
+## transistores para mover leds de potencia
+
+[el ULN2803 y todos sus parientes](https://www.sparkfun.com/products/312).  
+[ejemplo usando arduino](http://www.haberocean.com/2014/11/simple-circuit-for-controlling-led-strip-using-arduino-mega-and-uln2803/).  
+
+
+
+
+## Aplicaciones 1: En el ámbito de las artes experimentales.
+	
+	proyecto: la manifestacion irrepetible de una lejania (v.1.0)
+	proyecto: la manifestacion irrepetible de una lejania (v.1.1)
+	proyecto: la manifestacion irrepetible de una lejania (v.2.0)	
+
+	leds de potencia
+	alimentación.
+	consumo.
+	calor.
+	calculo de instalación y fuentes, cables, interruptores, etc.
 
 
 
