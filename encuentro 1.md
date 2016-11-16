@@ -1,5 +1,3 @@
-# encuentro 1
-
 ## electronica digital
 
 [enteder el transistor 1](http://www.brighthubengineering.com/diy-electronics-devices/123008-understanding-small-signal-npn-and-pnp-transistors/#imgn_3).  
@@ -31,8 +29,7 @@ de cualquier forma lo que mas nos interesa es el transistor en corte/saturación
 ### hola mundo  
 
 un "hola mundo" es un pequeño programa que nos sirve para saber si efectivamente tenemos todo correctamente instalado y estamos en condiciones de ponernos a desarrollar nuestros propios proyectos. en este caso, lo mas común es usar el ejemplo "Blink" que viene con el editor.
-lo que debería ocurrir luego de cargarlo es que el led montado en la placa del arduino que se encuentra conectado al pin13 titile a intervalos de un segundo.  el código (copio este aca pero en general debería buscar los ejemplos en la [raiz de este repositorio](https://github.com/Diex/arduinodesdecero/))
-
+lo que debería ocurrir luego de cargarlo es que el led montado en la placa del arduino que se encuentra conectado al pin13 titile a intervalos de un segundo.  
 
 Arduino cuenta con una cantidad variable según el modelo de pines que pueden ser usados tanto como entrada como salida. En principio hablamos de los pines digitales, esto es pines que solo pueden manejar dos valores: uno "alto" (HIGH) y uno "bajo" (LOW). 
 
@@ -54,11 +51,11 @@ Arduino cuenta con una cantidad variable según el modelo de pines que pueden se
 
 [los pines de salida en arduino](https://www.arduino.cc/en/Tutorial/DigitalPins).   
 
-	Properties of Pins Configured as OUTPUT
+*Properties of Pins Configured as OUTPUT
 
-	Pins configured as OUTPUT with pinMode() are said to be in a low-impedance state. This means that they can provide a substantial amount of current to other circuits. Atmega pins can source (provide positive current) or sink (provide negative current) up to 40 mA (milliamps) of current to other devices/circuits. This is enough current to brightly light up an LED (don't forget the series resistor), or run many sensors, for example, but not enough current to run most relays, solenoids, or motors.
+Pins configured as OUTPUT with pinMode() are said to be in a low-impedance state. This means that they can provide a substantial amount of current to other circuits. Atmega pins can source (provide positive current) or sink (provide negative current) up to 40 mA (milliamps) of current to other devices/circuits. This is enough current to brightly light up an LED (don't forget the series resistor), or run many sensors, for example, but not enough current to run most relays, solenoids, or motors.
 
-	Short circuits on Arduino pins, or attempting to run high current devices from them, can damage or destroy the output transistors in the pin, or damage the entire Atmega chip. Often this will result in a "dead" pin in the microcontroller but the remaining chip will still function adequately. For this reason it is a good idea to connect OUTPUT pins to other devices with 470Ω or 1k resistors, unless maximum current draw from the pins is required for a particular application.
+Short circuits on Arduino pins, or attempting to run high current devices from them, can damage or destroy the output transistors in the pin, or damage the entire Atmega chip. Often this will result in a "dead" pin in the microcontroller but the remaining chip will still function adequately. For this reason it is a good idea to connect OUTPUT pins to other devices with 470Ω or 1k resistors, unless maximum current draw from the pins is required for a particular application.*
 
 
 ## transistores para mover leds de potencia
