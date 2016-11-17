@@ -15,6 +15,17 @@ de cualquier forma lo que mas nos interesa es el transistor en corte/saturación
 [y proyectos electrónicos varios con transistores](http://www.proyectoelectronico.com/simples/intermitente-leds.html).  
 
 
+[el bc337 un transistor muy usado - 800mA IC !!](http://www.redrok.com/NPN_BC337_45V_800mA_0.625W_Hfe60_TO-92.pdf).  
+
+## mosfets
+
+
+[los mosfets](https://es.wikipedia.org/wiki/Transistor_de_efecto_de_campo_metal-%C3%B3xido-semiconductor) son una especie de transistores muy particulares. solo ON/OFF y no consumen corriente en la base (que en realidad es un GATE).
+
+[el IRF510 se banca mas de 5A](http://www.radiotechnika.hu/images/IRF510.pdf).  
+[este "amplificador" usa mosfets](https://www.dled.com.ar/amplificador-rgb-144w-12vdc-3-canales) por lo que puedo conectar las entradas directamente a los pines de mi arduuno para controlar tira de led de 12 V.
+
+
 ## introducción a arduino
 
 
@@ -25,6 +36,11 @@ de cualquier forma lo que mas nos interesa es el transistor en corte/saturación
 + la web de arduino [arduino.cc](https://www.arduino.cc/)  
 + el playground [arduino playground](http://playground.arduino.cc/)  
 + todo lo demás (por ejemplo, este curso)
+
+### drivers
+
+[este driver](https://blog.sengotta.net/signed-mac-os-driver-for-winchiphead-ch340-serial-bridge/) funciona en mac el capitan. inlcuso en sierra me funciona.   
+
 
 ### hola mundo  
 
@@ -61,6 +77,7 @@ Arduino cuenta con una cantidad variable según el modelo de pines que pueden se
 ## transistores para mover leds de potencia
 
 [el ULN2803 y todos sus parientes](https://www.sparkfun.com/products/312).  
+[la hoja de datos](https://www.sparkfun.com/datasheets/IC/uln2803a.pdf).  
 [ejemplo usando arduino](http://www.haberocean.com/2014/11/simple-circuit-for-controlling-led-strip-using-arduino-mega-and-uln2803/).  
 
 
@@ -75,8 +92,9 @@ Arduino cuenta con una cantidad variable según el modelo de pines que pueden se
 	consumo.
 	calor.
 	calculo de instalación y fuentes, cables, interruptores, etc.
-	pwm
-	tlc5940
+	
+	[pwm](https://www.youtube.com/watch?v=YmPziPfaByw).  
+	[tlc5940](http://www.ti.com/lit/ds/symlink/tlc5940.pdf).  
 
 
 
