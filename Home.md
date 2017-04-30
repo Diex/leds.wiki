@@ -1,6 +1,6 @@
 # Introduccion:  
 
-+ presentación del docente
++ presentación del docente y los alumnos
 
 + objetivos:
 	
