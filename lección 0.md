@@ -1,6 +1,6 @@
 # introducción:
 
-veamos primero algunos ejemplos:
+## veamos primero algunos ejemplos:
 
 [bolita loca]().  
 [Hunt Library Light Show](https://www.youtube.com/watch?v=tO2ul3JBoTg).  
