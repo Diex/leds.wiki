@@ -26,11 +26,11 @@ vean el tutorial de [afrotech](http://afrotechmods.com/tutorials/2011/11/27/mult
 ## miscelaneas
 
 [impacto ambiental y cancer](http://darksky.org/wp-content/uploads/bsk-pdf-manager/AMA_Report_2016_60.pdf).  
-	Although data are still emerging, some
+	"Although data are still emerging, some
 	evidence supports a long-term increase in the risk for cancer, diabetes, cardiovascular disease and
 	obesity from chronic sleep disruption or shiftwork and associated with exposure to brighter light
-	sources in the evening or night.
-	[un paper que habla de esto](http://ida.darksky.org/assets/documents/IDA-Blue-Rich-Light-White-Paper.pdf)
+	sources in the evening or night."
+	[y aquí un paper que habla de esto](http://ida.darksky.org/assets/documents/IDA-Blue-Rich-Light-White-Paper.pdf)
 
 [leds en iluminación exterior](http://darksky.org/wp-content/uploads/bsk-pdf-manager/IDA_LED_handout_48.pdf).  
 [un site con toneladas de información en castellano](http://www.ledfacil.com.ar). en particular el ["manualcito"](http://www.ledfacil.com.ar/Manualcito1.html).  
