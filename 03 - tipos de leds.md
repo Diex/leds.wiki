@@ -10,7 +10,7 @@
 [leds tipo bombilla tradicional](https://nergiza.com/tipos-de-leds-en-bombillas-smd-cob-5050-5630/).  
 [leds por potencias. (watts por lumen)](http://foroparalelo.com/general/tipos-leds-listados-potencia-lumens-114508/).  
 [un catálogo bastante extenso](https://www.dled.com.ar/).  
-
+[un site con toneladas de información en castellano](http://www.ledfacil.com.ar). en particular el ["manualcito"](http://www.ledfacil.com.ar/Manualcito1.html).  
 
 ## experimentos:
 
@@ -33,4 +33,3 @@ vean el tutorial de [afrotech](http://afrotechmods.com/tutorials/2011/11/27/mult
 	[y aquí un paper que habla de esto](http://ida.darksky.org/assets/documents/IDA-Blue-Rich-Light-White-Paper.pdf)
 
 [leds en iluminación exterior](http://darksky.org/wp-content/uploads/bsk-pdf-manager/IDA_LED_handout_48.pdf).  
-[un site con toneladas de información en castellano](http://www.ledfacil.com.ar). en particular el ["manualcito"](http://www.ledfacil.com.ar/Manualcito1.html).  
