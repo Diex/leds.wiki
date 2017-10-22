@@ -17,3 +17,15 @@
 [corrección de color usando un sensor](http://rgb-123.com/ws2812-color-output/).  
 
 
+
+[tutorial en adafruit](https://learn.adafruit.com/using-an-infrared-library/controlling-neopixels-with-ir-1)  
+[fadecandy](https://www.adafruit.com/product/1689)  
+[control remoto IR](http://articulo.mercadolibre.com.ar/MLA-610093193-control-remoto-ir-infrarrojo-receptor-emisor-arduino-nubbeo-_JM)   
+[open pixel control](http://openpixelcontrol.org/)   
+[neopixel vestible](https://www.adafruit.com/products/1260)   
+[la hoja de datos](https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf)   
+[variantes de los leds](https://www.adafruit.com/category/168)   
+[remote](https://learn.adafruit.com/using-an-infrared-library/hardware-needed)   
+[tutorial](https://learn.sparkfun.com/tutorials/ir-communication)   
+[sensor](https://arduino-info.wikispaces.com/IR-RemoteControl)    
+

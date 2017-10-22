@@ -2,7 +2,6 @@
 
 [formas de manejar leds](http://www.pcbheaven.com/userpages/LED_driving_and_controlling_methods/)   
 
-
 ## matrices de leds
 
 cuando queremos controlar una gran cantidad de leds, es evidente que el total de pines de salida de cualquier dispositivo digital es limitado para cosas de escala incluso pequeña.
