@@ -15,3 +15,5 @@ para entender como se consigue "potencia eléctrica" necesitamos entender la dif
 [ver curso arduino: tensión y corriente](https://github.com/Diex/arduinodesdecero/wiki/Tensi%C3%B3n-y-Corriente).  
 
 
+
+
