@@ -31,3 +31,4 @@ una pantalla por ejemplo usa multiplexado a alta velocidad. aprovechando la pers
 
 [un modulo con matriz ya armado](http://www.nubbeo.com.ar/modulo-display-matriz-puntos-64-leds-max7219-arduino-nubbeo-549561869xJM).  
 [una librería para manejar estos chips con arduino](https://playground.arduino.cc/Main/LedControl).  
+[el detalle](http://www.wayoda.org/arduino/ledcontrol/index.html).  
