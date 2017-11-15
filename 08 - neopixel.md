@@ -29,3 +29,15 @@
 [tutorial](https://learn.sparkfun.com/tutorials/ir-communication)   
 [sensor](https://arduino-info.wikispaces.com/IR-RemoteControl)    
 
+## matrices
+[gfx library](https://learn.adafruit.com/adafruit-gfx-graphics-library/overview).  
+
+## proyectos
+
+[neopixel painter](https://learn.adafruit.com/neopixel-painter/overview).  
+
+
+## miscelaneas
+
+[lo primero que perdés es la memoria](https://learn.adafruit.com/memories-of-an-arduino/you-know-you-have-a-memory-problem-when-dot-dot-dot).  
+
